@@ -1,0 +1,288 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.maindiv{
+   /* border: 1px solid black; */
+    height: auto;
+    display: flex;
+justify-content: center;
+flex-wrap: wrap;
+/* padding: 15px 0px; */
+
+}
+ .maindiv .main-card{
+    /* background: white; */
+    height: 450px;
+    width: 300px;
+    margin: 10px;
+   /* border: 1px solid black; */
+    box-shadow: 0px 0px 15px gray;
+    position: relative;
+    overflow: hidden;
+ 
+   
+}
+.maindiv .main-card .box1{
+    width: 225px;
+    height: 564px;
+   
+    position: absolute;
+   
+    transform: rotate(134deg);
+    top: -10%;
+    left: 12%;
+    background-color: rgba(0, 0, 0, 0.781);
+   
+   
+}
+.maindiv .main-card .up-box2{
+    width: 100px;
+    height: 100px;
+
+    position: absolute;
+
+    transform: rotate(225deg);
+    top: -10%;
+    left: 16%;
+    background-color:rgb(235,15,81);
+    border-radius: 5px 5px;
+    box-shadow: 1px 1px 1px solid white;
+    z-index: 1;
+}
+.maindiv .main-card .up-box2-beside{
+    width: 40px;
+    height: 40px;
+   position: absolute;
+   top: 7%;
+    left:55%;
+   /* border: 1px solid black; */
+    z-index: 1; 
+}
+.maindiv .main-card .up-box2-beside1{
+      width: 70px;
+    height: 40px;
+   position: absolute;
+   top: 7%;
+    left: 70%;
+   /* border: 1px solid black; */
+    z-index: 1; 
+}
+.maindiv .main-card .up-box2-beside1 h4{
+    letter-spacing:3px ;
+}
+.maindiv .main-card .up-box2-beside img{
+    width: 100%;
+    width: 100%;
+    transform: rotateY(180deg);
+}
+.maindiv .main-card .beside-box3{
+    width: 90px;
+    height: 90px;
+    /* border: 1px solid white; */
+    position: absolute;
+    
+    transform: rotate(225deg);
+    top: 8%;
+    left: -7%;
+}
+.maindiv .main-card .beside-box3 img{
+    width: 100%;
+    height: 100%;
+}
+.maindiv .main-card .center-box4{
+    width: 100px;
+    height: 100px;
+    border: 1px solid white;
+    position: absolute;
+
+    transform: rotate(225deg);
+    top: 24%;
+    left: 16%;
+    border-radius: 5px 5px;
+
+}
+.maindiv .main-card .center-box4 img{
+   width: 100px;
+    height: 100px;  
+        transform: rotate(180deg);
+}
+.maindiv .main-card .drown-box5-up{
+     width: 100px;
+    height: 100px;
+    /* border: 1px solid black; */
+  
+    position: absolute;
+    overflow: hidden;
+    transform: rotate(225deg);
+   top: 61%;
+    left: -16%;
+   
+}
+.maindiv .main-card .drown-box5-up img{
+    width: 100%;
+    height: 100%;
+}
+.maindiv .main-card .drown-box5{
+    width: 100px;
+    height: 100px;
+    /* border: 1px solid white; */
+    background-color:rgb(235,15,81);
+    position: absolute;
+    overflow: hidden;
+    transform: rotate(225deg);
+    top: 42%;
+    left: -9%;
+    border-radius: 5px 5px; 
+   
+}
+.maindiv .main-card .drown-box5 .black-box{
+ width: 35px;
+    height: 35px;
+   border: 2px solid rgba(5,5,34,0.76);
+    position: absolute;
+   z-index: 1;
+    transform: rotate(270deg);
+    top: 45px;
+    left: -16px;
+    border-radius: 5px 5px; 
+}
+.maindiv .main-card .right-box6{
+    width: 25px;
+    height: 25px;
+    border: 1px solid gray;
+    position: absolute;
+    
+    transform: rotate(225deg);
+    top: 96PX;
+    left: 141PX;
+    border-radius:5PX 5PX; 
+}
+.maindiv .main-card .ridrown-box7{
+    width: 13px;
+    height: 13px;
+    border: 1px solid gray;
+    position: absolute;
+   
+    transform: rotate(222deg);
+    top: 27%;
+    left: 54%;
+    border-radius: 3PX 3PX; 
+}
+.maindiv .main-card .lefdrown-box8{
+    width: 35px;
+    height: 35px;
+    border: 2px solid white;
+    position: absolute;
+   z-index: 1;
+    transform: rotate(223deg);
+    top: 53%;
+    left: 15%;
+    border-radius: 5px 5px; 
+}
+.maindiv .main-card .para-box9{
+    width: 153px;
+    height: 100px;
+    border: 1px solid gray;
+    position: absolute;
+    top:49%;
+    left:37%;
+    color: white;
+}
+.maindiv .main-card .para-box9 .up{
+    width: 150px;
+    height: 40px;
+    border: 1px solid black;
+}
+.maindiv .main-card .para-box9 .up .up-drown{
+    font-size: 35px;
+}
+.maindiv .main-card .para-box9 .up .up-drown1{
+    font-size: 22px;
+}
+.maindiv .main-card .para-box9 .drown{
+    width: 150px;
+    /* height: 40px; */
+    border: 1px solid black;
+   
+}
+.maindiv .main-card .para-box9 .drown .up h5{
+    color: gray;
+}
+.maindiv .main-card .small-box10{
+    width: 22px;
+    height: 22px;
+    border: 1px solid gray;
+    position: absolute;
+   
+    transform: rotate(222deg);
+   top: 79%;
+    left: 48%;
+    border-radius: 3PX 3PX; 
+}
+.maindiv .main-card .big-box11{
+    width: 43px;
+    height: 43px;
+    border: 1px solid gray;
+    position: absolute;
+   z-index: 1;
+    transform: rotate(223deg);
+   top: 82%;
+    left: 54%;
+    border-radius: 5px 5px; 
+}
+.maindiv .main-card .text{
+    position:absolute;
+    /* z-index: 999; */
+    /* border: 1px solid red; */
+    top: 230px;
+    left: 121px;
+}
+.maindiv .main-card .text .top{
+    color: white;
+}
+.maindiv .main-card .text .top h4{
+    font-size: 25px;
+   font-family: sans-serif;
+}
+.maindiv .main-card .text .top p{
+    font-size: 15px;
+   font-family: sans-serif;
+}
+
+.maindiv .main-card .text .bottom{
+    margin: 10px 0px;
+    text-align: center;
+}
+.maindiv .main-card .text .bottom p{
+    color: gray;
+    font-size: 12px;
+} 
+.maindiv .main-card .text .bottom i{
+    color: white;
+    font-size: 13px;
+    
+} 
+.maindiv .main-card .box12{
+      width: 126px;
+    height: 20px;
+   position: absolute;
+  top: 89%;
+    left: 5%;
+   /* border: 1px solid black; */
+    z-index: 1;  
+}
+.maindiv .main-card .box12 img{
+    width: 100%;
+    height: 100%;
+}
+.maindiv .main-card .box13{
+    width: 90px;
+    height: 10px;
+   position: absolute;
+  top: 94%;
+    left: 7%;
+   /* border: 1px solid black; */
+    z-index: 1;  
+    font-size: 10px;  
+}
